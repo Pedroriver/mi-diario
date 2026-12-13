@@ -131,3 +131,43 @@ footer { text-align: center; color: var(--suave); font-size: .9rem; padding: 40p
 .entry .photos img{cursor:zoom-in}
 .visor{position:fixed; inset:0; z-index:50; background:rgba(0,0,0,.88); display:grid; place-items:center; padding:18px; cursor:zoom-out}
 .visor img{max-width:100%; max-height:100%; border-radius:12px; display:block}
+
+.visor {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  cursor: zoom-out;
+}
+
+.visor img {
+  max-width: 95vw;
+  max-height: 95vh;
+  object-fit: contain;
+  cursor: default;
+}
+
+.visor-cerrar {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.visor-cerrar:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
