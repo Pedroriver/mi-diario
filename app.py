@@ -53,7 +53,7 @@ def inicio():
                 if archivo and archivo.filename != '':
                     try:
                         # Subimos a Cloudinary
-                        resultado = cloudinary.uploader.upload(archivo)
+                        resultado = cloudinary.uploader.upload(archivo, resource_type="auto")
                         urls_guardadas.append(resultado['secure_url'])
                     except Exception as e:
                         print(f"Error subiendo imagen: {e}")
