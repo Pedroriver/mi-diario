@@ -172,6 +172,7 @@ footer { text-align: center; color: var(--suave); font-size: .9rem; padding: 40p
   background: rgba(255, 255, 255, 0.3);
 }
 .galeria video {
+   grid-column: 1 / -1; 
   max-width: 100%;
   height: auto;
   border-radius: 8px;
