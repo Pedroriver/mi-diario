@@ -64,15 +64,19 @@
             <p style="white-space: pre-wrap;">{{ entrada.texto }}</p>
 
             {% if entrada.fotos %}
-              <div class="galeria">
-                {% for url in entrada.fotos.split(',') %}
-                  {% if url %}
-                    <img src="{{ url }}" alt="Foto de {{ entrada.titulo }}" loading="lazy">
-                  {% endif %}
-                {% endfor %}
-              </div>
-            {% endif %}
-          </article>
+  <div class="galeria">
+    {% for url in entrada.fotos.split(',') %}
+      {% if url %}
+        {% if '/video/upload/' in url %}
+          <video src="{{ url }}" controls preload="metadata" playsinline></video>
+        {% else %}
+          <img src="{{ url }}" alt="Foto de {{ entrada.titulo }}" loading="lazy">
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+  </div>
+{% endif %}
+        </article>
         {% else %}
           <p class="vacio">Aún no hay entradas. Escribe la primera arriba 🍁</p>
         {% endfor %}
