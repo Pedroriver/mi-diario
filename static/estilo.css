@@ -171,3 +171,9 @@ footer { text-align: center; color: var(--suave); font-size: .9rem; padding: 40p
 .visor-cerrar:hover {
   background: rgba(255, 255, 255, 0.3);
 }
+.galeria video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
